@@ -110,6 +110,10 @@ class API_Update_Updater {
 			$meta['rollout'] = array(
 				'strategy' => $release['rollout_strategy'],
 			);
+		} elseif ( $post->rollout_strategy ) {
+			$meta['rollout'] = array(
+				'strategy' => $post->rollout_strategy,
+			);
 		}
 
 		$data = array(
